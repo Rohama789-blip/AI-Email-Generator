@@ -8,41 +8,41 @@
   <title>AI Email Studio — Write better emails</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root{color-scheme:dark;--bg:#080b14;--panel:#101624;--panel2:#131c2d;--line:rgba(154,176,213,.14);--muted:#8995aa;--text:#edf3ff;--blue:#6c8cff;--cyan:#55d6e8;--white:#fff}
     *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 5%,rgba(60,91,190,.2),transparent 35%),radial-gradient(ellipse at 90% 80%,rgba(27,164,185,.11),transparent 30%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif}
+    body{margin:0;min-height:100vh;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:-.012em;background:radial-gradient(ellipse at 12% 5%,rgba(60,91,190,.2),transparent 35%),radial-gradient(ellipse at 90% 80%,rgba(27,164,185,.11),transparent 30%),var(--bg);color:var(--text);font-family:"Inter",sans-serif}
     a{color:inherit;text-decoration:none}
     .shell{max-width:1180px;margin:auto;padding:26px 34px 36px}
     .topbar{display:flex;align-items:center;justify-content:space-between;padding:4px 0 28px;border-bottom:1px solid var(--line)}
-    .brand{display:flex;align-items:center;gap:12px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.4px}
+    .brand{display:flex;align-items:center;gap:12px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;letter-spacing:-.4px}
     .brand-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#7895ff,#4a62d6);box-shadow:0 8px 24px #536de344;color:white;font-size:18px}
-    .brand small{display:block;color:var(--muted);font:500 10px "DM Sans";letter-spacing:1.5px;text-transform:uppercase;margin-top:2px}
+    .brand small{display:block;color:var(--muted);font:500 10px "Inter";letter-spacing:1.5px;text-transform:uppercase;margin-top:2px}
     .top-status{display:flex;align-items:center;gap:8px;color:#a9b6cc;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:8px 12px;background:#ffffff05}
     .pulse{width:7px;height:7px;border-radius:50%;background:#5bd6a5;box-shadow:0 0 12px #5bd6a588}
     .intro{padding:42px 0 30px;max-width:720px}
     .eyebrow{display:inline-flex;align-items:center;gap:8px;color:#9fb2ff;text-transform:uppercase;font-size:11px;font-weight:700;letter-spacing:1.8px}
     .eyebrow:before{content:"";width:22px;height:1px;background:var(--cyan)}
-    h1{font:800 clamp(34px,5vw,54px)/1.08 Manrope,sans-serif;letter-spacing:-2.4px;margin:14px 0 12px}
+    h1{font:800 clamp(34px,5vw,54px)/1.08 "Plus Jakarta Sans",sans-serif;letter-spacing:-2.7px;margin:14px 0 12px}
     h1 span{background:linear-gradient(100deg,#91a8ff 10%,#63d9e5 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .intro p{margin:0;color:#9aa7bc;font-size:15px;line-height:1.7;max-width:590px}
+    .intro p{margin:0;color:#9aa7bc;font-size:15px;line-height:1.85;letter-spacing:-.01em;max-width:590px}
     .workspace{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);gap:20px;align-items:stretch}
     .card{background:linear-gradient(150deg,rgba(19,28,45,.96),rgba(13,19,32,.96));border:1px solid var(--line);border-radius:20px;box-shadow:0 22px 65px #0003;overflow:hidden}
     .card-head{padding:21px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
-    .card-head h2{font:700 15px Manrope;margin:0}
+    .card-head h2{font:700 15px "Plus Jakarta Sans";margin:0}
     .step{color:#91a3c2;font-size:11px;letter-spacing:1px;text-transform:uppercase}
     form{padding:24px}
     .field{margin-bottom:21px}
     label{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px;font-size:12px;font-weight:700;color:#dce5f6}
     label span{font-size:11px;color:#74829b;font-weight:500}
-    input,textarea,select{width:100%;background:#090f1c;border:1px solid #26334a;border-radius:11px;color:var(--text);font:500 14px "DM Sans";padding:13px 14px;outline:none;transition:border .2s,box-shadow .2s}
+    input,textarea,select{width:100%;background:#090f1c;border:1px solid #26334a;border-radius:11px;color:var(--text);font:500 14px "Inter";padding:13px 14px;outline:none;transition:border .2s,box-shadow .2s}
     input::placeholder,textarea::placeholder{color:#65728a}
     input:focus,textarea:focus,select:focus{border-color:#718dff;box-shadow:0 0 0 3px #718dff20}
     textarea{min-height:142px;resize:vertical;line-height:1.6}
     select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
     .hint{margin-top:7px;color:#71809a;font-size:11px;line-height:1.5}
-    .generate{width:100%;border:0;border-radius:11px;padding:15px 18px;background:linear-gradient(100deg,#6685ff,#4e68d8 58%,#3e9fb8);color:white;font:700 14px Manrope;cursor:pointer;box-shadow:0 10px 26px #536de333;transition:transform .2s,filter .2s}
+    .generate{width:100%;border:0;border-radius:11px;padding:15px 18px;background:linear-gradient(100deg,#6685ff,#4e68d8 58%,#3e9fb8);color:white;font:700 14px "Plus Jakarta Sans";cursor:pointer;box-shadow:0 10px 26px #536de333;transition:transform .2s,filter .2s}
     .generate:hover{transform:translateY(-2px);filter:brightness(1.1)}
     .generate:disabled{opacity:.65;cursor:wait;transform:none}
     .side{display:flex;flex-direction:column}
@@ -51,17 +51,17 @@
     .visual:before,.visual:after{content:"";position:absolute;border:1px solid #9cb5ff26;border-radius:50%;width:190px;height:190px}
     .visual:after{width:245px;height:245px}
     .orb{width:82px;height:82px;border-radius:26px;display:grid;place-items:center;background:linear-gradient(145deg,#8ca5ff,#5268cf);box-shadow:0 0 55px #6d8eff77;z-index:1;font-size:34px;transform:rotate(-8deg)}
-    .side h3{font:700 14px Manrope;margin:0 0 8px}
-    .side-copy{font-size:13px;line-height:1.7;color:#8f9db4;margin:0 0 20px}
+    .side h3{font:700 14px "Plus Jakarta Sans";margin:0 0 8px}
+    .side-copy{font-size:13px;line-height:1.85;letter-spacing:-.005em;color:#8f9db4;margin:0 0 20px}
     .benefits{display:grid;gap:13px;margin-top:auto}
-    .benefit{display:flex;gap:11px;align-items:flex-start;color:#bdc9dc;font-size:12px;line-height:1.5}
+    .benefit{display:flex;gap:11px;align-items:flex-start;color:#bdc9dc;font-size:12px;line-height:1.7;letter-spacing:-.005em}
     .check{width:20px;height:20px;flex:0 0 20px;border-radius:7px;display:grid;place-items:center;background:#5bd6a51a;color:#66d8ad;font-size:12px}
     .result{margin-top:20px;border:1px solid #5278d966;background:linear-gradient(145deg,#111d34,#0d1627);border-radius:18px;overflow:hidden}
     .result .card-head{border-color:#526da533}
     .result-body{padding:22px 24px}
-    .email-content{white-space:pre-wrap;overflow-wrap:anywhere;color:#dce6f7;font-size:13px;line-height:1.85;background:#080e1a;border:1px solid var(--line);padding:18px;border-radius:12px;max-height:520px;overflow:auto}
+    .email-content{font-family:"Inter",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:#dce6f7;font-size:13px;line-height:1.85;background:#080e1a;border:1px solid var(--line);padding:18px;border-radius:12px;max-height:520px;overflow:auto}
     .result-actions{display:flex;justify-content:flex-end;margin-bottom:12px}
-    .copy{border:1px solid #354765;background:#1a2942;color:#cbd9f5;border-radius:9px;padding:9px 13px;font:600 12px "DM Sans";cursor:pointer}
+    .copy{border:1px solid #354765;background:#1a2942;color:#cbd9f5;border-radius:9px;padding:9px 13px;font:600 12px "Inter";cursor:pointer}
     .copy:hover{border-color:#7895ff;color:white}
     .footer{display:flex;justify-content:space-between;gap:16px;padding-top:25px;color:#64728a;font-size:11px}
     .footer strong{color:#93a4c1;font-weight:600}
