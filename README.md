@@ -5,7 +5,7 @@ The application generates professional, ready-to-send emails based on the recipi
 
 ## 🌐 Live Demo
 
-Try the deployed application: **[AI Email Generator](https://ai-email-generator.vercel.app)**
+Try the deployed application: **[AI Email Generator](https://ai-email-generator-eight.vercel.app)**
 
 ## ✨ Features
 
