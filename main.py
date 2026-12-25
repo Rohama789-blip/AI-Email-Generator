@@ -52,12 +52,13 @@ Requirements:
         try:
             client = genai.Client(api_key=api_key)
             response = client.models.generate_content(
-                model="gemini-3.6-flash",
+                model="gemini-3-flash-preview",
                 contents=prompt,
             )
             email = response.text or "The AI model returned an empty response. Please try again."
-        except Exception:
-            email = "Email generation failed. Please check that your Gemini API key is valid and that the selected model is available, then try again."
+        except Exception as exc:
+            print(f"Gemini API error: {type(exc).__name__}: {exc}")
+            email = "Email generation failed. Please check your Vercel runtime logs for the exact Gemini API error, and verify that GEMINI_API_KEY is valid."
 
     return templates.TemplateResponse(
         request=request,
