@@ -3,6 +3,10 @@
 An AI-powered email generator built with **FastAPI** and **Google Gemini AI**.
 The application generates professional, ready-to-send emails based on the recipient, purpose, and selected tone.
 
+## 🌐 Live Demo
+
+Try the deployed application: **[AI Email Generator](https://ai-email-generator.vercel.app)**
+
 ## ✨ Features
 
 * 🤖 AI-powered email generation
