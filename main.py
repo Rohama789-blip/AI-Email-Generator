@@ -6,6 +6,7 @@ from fastapi import FastAPI, Form, Request
 from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
 from google import genai
+from google.genai import types
 
 BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
@@ -50,7 +51,12 @@ Requirements:
 - Do not add explanations outside the email.
 """
         try:
-            client = genai.Client(api_key=api_key)
+            # Gemini 3 preview models are served through the v1beta Developer API.
+            # google-genai v3 defaults to v1, so select v1beta explicitly.
+            client = genai.Client(
+                api_key=api_key,
+                http_options=types.HttpOptions(api_version="v1beta"),
+            )
             response = client.models.generate_content(
                 model="gemini-3-flash-preview",
                 contents=prompt,
